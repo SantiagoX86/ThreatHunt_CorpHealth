@@ -1,5 +1,9 @@
 # Threat Hunt Report
 
+------------------------------------------------------------------
+
+<img width="1000" alt="image" src="https://github.com/SantiagoX86/ThreatHunt_CorpHealth/blob/main/CorpHealth_image.png">
+
 **Organization:** LogNPacific  
 **Analyst:** Sean Santiago  
 **Hunt Name:** CorpHealth Threat Hunt  
